@@ -1,0 +1,5 @@
+#' Incrementation function
+#' @export
+incr <- fn(a: int): int {
+	a + 1
+};
